@@ -16,7 +16,7 @@ Graduate student in Forestry at the Institute of Forestry and Environmental Scie
 - **Biomass estimation and forest disturbance assessment of Sal forest** using GIS and remote sensing (internship, Bangladesh Forest Research Institute)
 
 ## Tools
-`Google Earth Engine` `JavaScript` `QGIS` `ArcGIS` `Random Forest` `Zotero`
+`Google Earth Engine` `JavaScript` `QGIS` `ArcGIS` `Random Forest`
 
 Learning: `Python` `geemap` `scikit-learn`
 
