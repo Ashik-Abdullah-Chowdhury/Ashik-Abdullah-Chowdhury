@@ -1,6 +1,6 @@
 # Hi, I'm Ashik Abdullah Chowdhury 👋
 
-M.S. student in Forestry at the Institute of Forestry and Environmental Sciences, University of Chittagong, Bangladesh. I use satellite remote sensing and GIS to study floods, water resources and environmental change, and I'm applying for funded graduate research positions in the USA for Fall 2027.
+Graduate student in Forestry at the Institute of Forestry and Environmental Sciences, University of Chittagong, Bangladesh. I use satellite remote sensing and GIS to study floods, water resources and environmental change, and I'm applying for funded graduate research positions in the USA for Fall 2027.
 
 ## Research interests
 - Flood inundation and vulnerability mapping
